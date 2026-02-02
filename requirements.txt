@@ -1,0 +1,32 @@
+# Python version
+# Python 3.10.x
+
+# Core
+numpy>=1.23,<2.3
+pandas>=1.5,<2.4
+scipy>=1.9,<1.16
+scikit-learn>=1.2,<1.8
+matplotlib>=3.6,<3.11
+seaborn>=0.12,<0.14
+
+# Audio Processing (STABLE for Python 3.10)
+librosa==0.11.0
+soundfile>=0.12
+audioread>=3.0
+soxr>=1.0
+
+# Librosa dependencies
+numba>=0.61
+llvmlite>=0.44
+
+# Deep Learning (choose ONE framework)
+tensorflow==2.20.0
+keras==3.12.0
+# torch==1.13.1
+# torchaudio==0.13.1
+
+# Utilities
+joblib>=1.2
+tqdm>=4.65
+ipykernel>=6.25
+jupyter>=1.0
